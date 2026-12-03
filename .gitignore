@@ -1,0 +1,33 @@
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+/pubspec.lock
+**/doc/api/
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+*.lock
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Android
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/key.properties
+*.jks
+
+# macOS
+.DS_Store
+
+# Coverage
+coverage/
